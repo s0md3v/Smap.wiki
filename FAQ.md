@@ -8,4 +8,6 @@
 export PATH=$PATH:/usr/local/go/bin
 ```
 
-If this doesn't work, it means you are doing something wrong. It's up to you to find what you are doing wrong by looking using [Google](https://google.com).
+If this doesn't work, it means you are doing something wrong. It's up to you to find what you are doing wrong. In most cases, it can be fixed by searching `how to set up golang path in linux/windows/mac` on [Google](https://google.com).
+
+If still can't find anything, download a binary from [here](https://github.com/s0md3v/Smap/releases) and use that.
