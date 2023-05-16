@@ -7,6 +7,10 @@
 ```
 export PATH=$PATH:/usr/local/go/bin
 ```
+OR
+```
+export PATH=$PATH:$(go env GOPATH)/bin
+```
 
 If this doesn't work, it means you are doing something wrong. It's up to you to find what you are doing wrong. In most cases, it can be fixed by searching `how to set up golang path in linux/windows/mac` on [Google](https://google.com).
 
